@@ -1,4 +1,14 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.1.4
+Date: 2026-08-26
+  Features:
+    - Added permanent-day support and individual runtime settings for every Space Age planet.
+    - Added a setting for planets provided by other mods.
+  Compatibility:
+    - Fulgora is disabled by default because permanent daylight stops its nighttime lightning.
+    - Space platforms are excluded because they do not have a day/night cycle.
+    - Planet surfaces restore their previous daytime and freeze state when Always Day is disabled.
+---------------------------------------------------------------------------------------------------
 Version: 2.1.3
 Date: 2026-08-26
   Bugfixes:
