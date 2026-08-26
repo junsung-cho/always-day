@@ -1,0 +1,7 @@
+---------------------------------------------------------------------------------------------------
+Version: 2.1.3
+Date: 2026-08-26
+  Bugfixes:
+    - Fixed new Freeplay games being frozen at dawn instead of noon.
+  Info:
+    - Added an uninstall note to the Always Day setting description.
